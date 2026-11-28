@@ -1,0 +1,2 @@
+rootProject.name = 'AnswerSiteWebView'
+include ':app'
